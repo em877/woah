@@ -1,0 +1,24 @@
+#Step 1: Initialise variables
+tripA = 97  # WillowTree to Gunnedah
+tripB = 97  # Gunndah to Narrabri
+tripC = 183 # Narrabri to Bourke
+tripD = 231 #Walgett to Bourke
+averageSpeed = 100 # km/hour
+
+# Step 2: Preform a calculation
+dist = tripA + tripB + tripC + tripD
+time = dist/averageSpeed
+numBreaks = time/2
+
+# Step 3: Print information
+print("Total distance:", dist)
+print("Average speed:", averageSpeed)
+print("Total time for trip:", time)
+print("Number of rest breaks:", numBreaks)
+
+# Step 4: Update a variable
+restBreak = 0.5 # 30 minutes
+time = time + (numBreaks * restBreak)
+
+# Step 5: Print updated information
+print("Updated time to travel:", time)
